@@ -1,5 +1,13 @@
 
 # install
+
+* node.js 와 npm 이 설치되어있는지 확인 
+
+1. node -v <== node.js 설치 유무/버전 확인
+
+2 . npm -v <== npm 설치 유무/버전 확인
+
+3. npm list -g <== npm 의 tree structure  확인
  
 * sass를 사용하기 위해서는 컴파일러가 필요 
 * window 환경
