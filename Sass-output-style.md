@@ -33,6 +33,8 @@ ex) sass base.scss base.css
 ~~~
 
 ###  :nested
+
+sass --watch style.scss:style.css --style nested
 ~~~ 
 .widget-social {
   text-align: right; }
@@ -46,6 +48,8 @@ ex) sass base.scss base.css
 ~~~ 
 
 ###  :expanded
+
+* sass --watch style.scss:style.css --style expanded
 ~~~
 .widget-social {
   text-align: right;
@@ -64,6 +68,7 @@ ex) sass base.scss base.css
 
 
 ###  :compact
+* sass --watch style.scss:style.css --style compact
 ~~~
 .widget-social { text-align: right; }
 .widget-social a, .widget-social a:visited { padding: 0 3px; color: #222222; color: rgba(34, 34, 34, 0.77); }
@@ -71,6 +76,7 @@ ex) sass base.scss base.css
 ~~~    
 
 ### :compressed
+* sass --watch style.scss:style.css --style compressed
 ~~~ 
 .widget-social{text-align:right}.widget-social a,.widget-social a:visited{padding:0 3px;color:#222222;color:rgba(34,34,34,0.77)}.widget-social a:hover{color:#B00909}
 ~~~  
