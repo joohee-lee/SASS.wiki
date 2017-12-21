@@ -1,3 +1,65 @@
+## Sass EX
+
+src/components/Button/Button.scss
+
+@import 'utils';
+
+.button {
+  background: $oc-green-7;
+  transition: all .2s ease-in;
+  display: inline-block;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  text-align: center;
+  color: white;
+  position: fixed;
+  font-size: 2rem;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+
+  @include place-at-center();
+
+  width: 1200px;
+
+  // 반응형 디자인
+  @include media("<huge") {
+    width: 1024px;
+  }
+
+  @include media("<large") {
+    width: 768px;
+  }
+
+  @include media("<medium") {
+    width: 90%;
+  }
+
+  // 마우스 상태에 따라 다른 효과 지정
+  &:hover {
+    background: $oc-green-6;
+  }
+  &:active {
+    margin-top: 3px;
+    background: $oc-green-8;
+  }
+}
+
+
+
+1. 코드 재사용 가능 
+
+2. 중첩으로 정의가 가능하다 보니 가독성이 좋음. 
+
+3. 반응형이나, 유지보수 할때 좀 더 용이 하다고 생각됨. 
+4. .scss 파일을 .css  파일(output)으로  여러가지 방식으로 할 수 있음.  
+:nested
+:compact
+:expanded
+:compressed
+
+
+
 ## Sass Project 를 위한  아키텍처 참고 URL
 - http://www.webactually.co.kr/archives/13106
 - https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/
